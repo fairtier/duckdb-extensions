@@ -52,3 +52,7 @@ Extensions are fetched at build time from `extensions.duckdb.org` (core) and
 `community-extensions.duckdb.org` (community, third-party), then baked and
 pinned by image digest. Boxes never install extensions at runtime; DuckFlight
 refuses client-issued `INSTALL`/`LOAD` (`REJECT_CLIENT_EXTENSIONS`).
+
+## License
+
+[Apache License 2.0](./LICENSE).
